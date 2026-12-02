@@ -1,0 +1,15 @@
+{
+  "name": "vero-copiato",
+  "displayName": "VeroCopiato",
+  "description": "Copy it clean. Copy buttons under every quote and code block in Claude's reply: take it as clean text or as markdown.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dmitry Koshelenko",
+    "url": "https://github.com/GomelHawk"
+  },
+  "homepage": "https://github.com/GomelHawk/VeroCopiato",
+  "repository": "https://github.com/GomelHawk/VeroCopiato",
+  "license": "MIT",
+  "keywords": ["copy", "clipboard", "markdown", "quote", "text"],
+  "types": "./types/index.d.ts"
+}
