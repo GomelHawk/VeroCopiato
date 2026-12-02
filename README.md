@@ -19,6 +19,12 @@ VeroCopiato puts two buttons under every quote and every code block in Claude's 
 **copy as raw text** gives you clean text, ready for a mail or a chat. **copy as
 markdown** gives you the same section with its formatting, for Jira, GitHub or Slack.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/GomelHawk/VeroCopiato/main/assets/promo.png"
+       alt="VeroCopiato at work in Claude Code"
+       width="840">
+</p>
+
 ## What you get
 
 Before - what a terminal copy gives you:
